@@ -22,21 +22,30 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # Baixa os arquivos do repositório.
       - name: Baixar projeto
         uses: actions/checkout@v4
 
+      # Configura o Node.js.
       - name: Configurar Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
 
+      # Configura o GitHub Pages antes da publicação.
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      # Instala as dependências.
       - name: Instalar dependências
         run: npm ci
 
+      # Gera os arquivos de produção do Vite.
       - name: Gerar versão de produção
         run: npm run build
 
+      # Envia a pasta dist para publicação.
       - name: Preparar publicação
         uses: actions/upload-pages-artifact@v3
         with:
@@ -51,6 +60,7 @@ jobs:
     needs: build
 
     steps:
+      # Publica o site.
       - name: Publicar no GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
