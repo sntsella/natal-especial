@@ -73,14 +73,16 @@ function App() {
     <main className="app-container">
 
       {/* Música compartilhada por todas as etapas. */}
-      <audio
-        ref={audioRef}
-        src="/music/dandelions.mp3"
-        loop
-        preload="auto"
-        onPlay={() => setIsPlaying(true)}
-        onPause={() => setIsPlaying(false)}
-      />
+      
+<audio
+  ref={audioRef}
+  src={`${import.meta.env.BASE_URL}music/dandelions.mp3`}
+  loop
+  preload="auto"
+  onPlay={() => setIsPlaying(true)}
+  onPause={() => setIsPlaying(false)}
+/>
+
 
       {/* Controle da trilha sonora. */}
       {stage !== 'introduction' && (
