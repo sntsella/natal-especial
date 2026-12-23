@@ -4,44 +4,46 @@ import { Heart, Sparkles } from 'lucide-react'
 // Para adicionar novas fotos, basta adicionar outro objeto nesta lista.
 // Fotos que compõem nosso álbum de melhores momentos.
 // Para trocar uma foto, basta alterar o caminho da imagem.
+
 const memories = [
   {
     title: 'Maceió, nós duas e o mar',
     subtitle: 'Nossa viagem de 2024',
-    image: '/memories/foto-6.JPG',
+    image: `${import.meta.env.BASE_URL}memories/foto-6.JPG`,
     size: 'large',
   },
   {
     title: 'Um momento só nosso',
     subtitle: 'Daqueles que merecem ser lembrados',
-    image: '/memories/foto-2.JPG',
+    image: `${import.meta.env.BASE_URL}memories/foto-2.JPG`,
     size: 'small',
   },
   {
     title: 'Nossas pequenas aventuras',
     subtitle: 'Sempre juntas',
-    image: '/memories/foto-7.JPG',
+    image: `${import.meta.env.BASE_URL}memories/foto-7.JPG`,
     size: 'small',
   },
   {
     title: 'Mais uma lembrança especial',
     subtitle: 'Um pedacinho da nossa história',
-    image: '/memories/foto-4.JPG',
+    image: `${import.meta.env.BASE_URL}memories/foto-4.JPG`,
     size: 'small',
   },
   {
     title: 'Segunda copa',
     subtitle: 'tão sonhado Hexa',
-    image: '/memories/foto-8.JPG',
+    image: `${import.meta.env.BASE_URL}memories/foto-8.JPG`,
     size: 'small',
   },
-   {
+  {
     title: 'Nós duas',
     subtitle: 'Meu lugar favorito',
-    image: '/memories/foto-5.JPG',
+    image: `${import.meta.env.BASE_URL}memories/foto-5.JPG`,
     size: 'small',
   },
 ]
+
 
 interface OurStoryProps {
   onContinue: () => void
