@@ -74,7 +74,7 @@ function App() {
 
       {/* Música compartilhada por todas as etapas. */}
       
-<audio
+    <audio
   ref={audioRef}
   src={`${import.meta.env.BASE_URL}music/dandelions.mp3`}
   loop
